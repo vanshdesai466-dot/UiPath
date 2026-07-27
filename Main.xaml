@@ -149,7 +149,7 @@
           </InArgument>
         </ui:ReadRange.WorkbookPath>
       </ui:ReadRange>
-      <ui:GetSecret TimeoutMS="{x:Null}" AssetName="employee_customer_details" DisplayName="Get Secret" FolderPath="Shared" sap:VirtualizedContainerService.HintSize="484.8,175.2" sap2010:WorkflowViewState.IdRef="GetSecret_1">
+      <ui:GetSecret TimeoutMS="{x:Null}" AssetName="employee_customer_details" DisplayName="Get Secret" FolderPath="vanshdesai466@gmail.com's workspace" sap:VirtualizedContainerService.HintSize="484.8,175.2" sap2010:WorkflowViewState.IdRef="GetSecret_1">
         <ui:GetSecret.Secret>
           <OutArgument x:TypeArguments="ss:SecureString">
             <CSharpReference x:TypeArguments="ss:SecureString" sap2010:WorkflowViewState.IdRef="CSharpReference`1_3">db_ConnectionString</CSharpReference>
